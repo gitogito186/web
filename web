@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ransomware by ACAP</title>
+  <style>
+    body {
+      background: black;
+      color: red;
+      font-family: monospace;
+      text-align: center;
+      padding-top: 50px;
+      animation: glitch 1s infinite;
+    }
+
+    @keyframes typing {
+      0% { text-shadow: 2px 2px red; }
+      50% { text-shadow: -2px -2px blue; }
+      100% { text-shadow: 2px 2px red; }
+    }
+
+    .btn {
+      margin: 20px;
+      padding: 15px 30px;
+      background: red;
+      color: white;
+      font-size: 18px;
+      border: none;
+      cursor: pointer;
+    }
+
+    #message {
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🛑 Ransomware by ACAP 🛑</h1>
+  <p>Hahaha Anda Terkena Ransomware!</p>
+  <p>Silahkan PM developer di Telegram:<br><a href="https://t.me/acapja" style="color:lime;">@acapja</a></p>
+  
+  <button class="btn" onclick="alert('Silahkan PM @acapja')">💸 Payment</button>
+  <button class="btn" onclick="checkPassword()">🔐 Password</button>
+
+  <div id="message"></div>
+
+  <script>
+    function checkPassword() {
+      const input = prompt("Masukkan password untuk membuka kunci:");
+      if (input === "acapzjir") {
+        document.body.innerHTML = "<h1 style='color:lime;'>✅ YOUR PHONE HAS VIRUS AGAIN</h1>";
+      } else {
+        document.body.innerHTML = "<h1 style='color:red;'>❌ Password Salah!</h1><p>Layar akan blank dalam 3 detik...</p>";
+        setTimeout(() => {
+          document.body.innerHTML = "";
+        }, 3000);
+      }
+    }
+  </script>
+</body>
+</html>
